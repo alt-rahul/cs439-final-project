@@ -1,8 +1,7 @@
 # Can the News Predict the Market? - How to Run
 
 You need Python 3.11 or newer. No API keys are needed, because the data is already in `data/raw/`. Internet is only needed to install missing packages.
-
-If you wanted to download this directory and run the files go through #1. But all the notebooks are runnable on CodeBench itself.
+THE DATA IS TOO BIG TO RUN IN CODENBECH AND SUBMIT. PLEASE GO TO: https://github.com/alt-rahul/cs439-final-project - TO ACCESS ALL DATA AND RUN THE NOTEBOOKS.
 
 ## 1. Install
 
